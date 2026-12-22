@@ -1,0 +1,1 @@
+configure the application property folder before starting the project
